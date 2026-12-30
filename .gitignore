@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.sqlite3*
+node_modules/
+WA_Fn-UseC_-Telco-Customer-Churn.csv
